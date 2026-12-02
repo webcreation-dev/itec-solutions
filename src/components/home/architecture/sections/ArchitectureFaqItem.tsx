@@ -34,7 +34,7 @@ const ArchitectureFaqItem: React.FC<ArchitectureFaqItemProps> = ({ item }) => {
             >
                 <div className="accordion-body al-choose-archi-details-para p-relative">
                     <p>
-                        ITEC coordonne les compétences utiles afin de garder une vision claire des priorités, des interfaces et des décisions à chaque étape du projet.
+                        BETEC coordonne les compétences utiles afin de garder une vision claire des priorités, des interfaces et des décisions à chaque étape du projet.
                     </p>
                     <span className="p-absolute">
                         <i className="flaticon-policy"></i>

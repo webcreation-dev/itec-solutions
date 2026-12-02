@@ -16,14 +16,14 @@ const AboutCreativeIntro = () => {
                     <div className="col-xxl-5 col-xl-4 col-lg-4">
                         <div className="tp-about-subtitle mb-30 tp_fade_anim" data-delay=".3">
                             <span className={`tp-section-subtitle tp-ff-heading fw-500 ${textColor} fs-16`}>
-                                <span className="borders d-inline-block"></span>À propos d’ITEC Solutions
+                                <span className="borders d-inline-block"></span>À propos d’BETEC
                             </span>
                         </div>
                     </div>
                     <div className="col-xxl-7 col-xl-8 col-lg-8">
                         <div className="tp-about-content mb-30">
                             <h4 className={`tp-about-title fs-50 fs-xl-45 fs-lg-35 fw-500 lh-120-per ls-0 mb-25 tp_fade_anim ${textColor}`} data-delay=".5">
-                                <span></span>ITEC Solutions réunit ingénierie, construction et développement immobilier pour accompagner des projets durables.
+                                <span></span>BETEC réunit ingénierie, construction et développement immobilier pour accompagner des projets durables.
                             </h4>
                             <div className="tp_fade_anim" data-delay=".6">
                                 <p className={`tp-about-para tp-ff-heading fw-500 fs-22 ${descColor}`}>

@@ -99,7 +99,7 @@ const ServiceDetails = () => {
             )
         },
         {
-            question: "Comment ITEC suit-il les travaux ?",
+            question: "Comment BETEC suit-il les travaux ?",
             answer: (
                 <>
                     <p>Le suivi repose sur une présence régulière et des points d’avancement partagés afin de <span className={faqSpanClass}>traiter les sujets au bon moment et garder une information claire.</span></p>
@@ -116,7 +116,7 @@ const ServiceDetails = () => {
             question: "Intervenez-vous en génie civil ?",
             answer: (
                 <>
-                    <p>Oui. Selon la nature de l’opération, ITEC peut mobiliser les compétences nécessaires pour les <span className={faqSpanClass}>ouvrages, infrastructures et interfaces techniques</span> associés au projet.</p>
+                    <p>Oui. Selon la nature de l’opération, BETEC peut mobiliser les compétences nécessaires pour les <span className={faqSpanClass}>ouvrages, infrastructures et interfaces techniques</span> associés au projet.</p>
                     <span className="tp-faq-list-title d-inline-block mb-10">Notre approche s’appuie sur :</span>
                     <ul>
                         <li>1. L’analyse des contraintes du site.</li>
@@ -127,7 +127,7 @@ const ServiceDetails = () => {
             )
         },
         {
-            question: "Comment démarre un projet avec ITEC ?",
+            question: "Comment démarre un projet avec BETEC ?",
             answer: (
                 <>
                     <p>Tout commence par un échange pour comprendre vos objectifs, le site et les contraintes du programme. Nous proposons ensuite <span className={faqSpanClass}>un cadre d’intervention adapté à votre projet.</span></p>
@@ -239,7 +239,7 @@ const ServiceDetails = () => {
                         <div className="col-lg-6">
                             <div className="tp-service-details-content mr-105 mb-40">
                                 <p className={`${overviewDescClass} mb-20`}>
-                                    L&apos;ingénierie ITEC vise à sécuriser chaque étape du projet : compréhension du besoin, études de faisabilité, choix techniques et organisation de l&apos;exécution.
+                                    L&apos;ingénierie BETEC vise à sécuriser chaque étape du projet : compréhension du besoin, études de faisabilité, choix techniques et organisation de l&apos;exécution.
                                 </p>
                                 <p className={overviewDescClass}>
                                     Nous faisons dialoguer maîtrise d&apos;ouvrage, architectes, bureaux d&apos;études et entreprises afin de conserver une vision cohérente des objectifs de coût, qualité et délai.

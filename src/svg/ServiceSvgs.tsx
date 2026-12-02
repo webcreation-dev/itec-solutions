@@ -226,6 +226,29 @@ export const CreativeDesignIcon = () => {
         </svg>
     )
 };
+// Études fluides : goutte (plomberie) + éclair (électricité)
+export const FluidsIcon = () => {
+    return (
+        <svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 6C24 6 7 26.5 7 40.5C7 49.9 14.6 57.5 24 57.5C33.4 57.5 41 49.9 41 40.5C41 26.5 24 6 24 6Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+            <path d="M15.5 41.5C15.5 46.2 19.3 50 24 50" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <path d="M52 14L41.5 38H51L46 64L63 34H53L59.5 14H52Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+        </svg>
+    )
+};
+// Études thermiques : thermomètre + ondes de chaleur
+export const ThermalIcon = () => {
+    return (
+        <svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 41.5V11C22 7.7 24.7 5 28 5C31.3 5 34 7.7 34 11V41.5C37.6 43.6 40 47.5 40 52C40 58.6 34.6 64 28 64C21.4 64 16 58.6 16 52C16 47.5 18.4 43.6 22 41.5Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+            <circle cx="28" cy="52" r="5.5" fill="currentColor" />
+            <path d="M28 46.5V20" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+            <path d="M34 16H39M34 24H39M34 32H39" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <path d="M50 20C47 24 53 28 50 32C47 36 53 40 50 44" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <path d="M60 20C57 24 63 28 60 32C57 36 63 40 60 44" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+    )
+};
 //AI Agency Service Icons
 export const StackedLayersIcon = () => {
     return (

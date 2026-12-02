@@ -1,7 +1,7 @@
 import Team from "@/components/pages/team/layouts/Team";
 
 export const metadata = {
-    title: "Nos filiales | ITEC Solutions",
+    title: "Nos filiales | BETEC",
 };
 
 const page = () => <Team />;

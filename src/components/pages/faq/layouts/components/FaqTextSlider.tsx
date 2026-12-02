@@ -4,12 +4,12 @@ import React from "react";
 import Marquee from "react-fast-marquee";
 
 const sliderItems = [
-    { first: "ITEC", second: "Solutions" },
+    { first: "BETEC", second: "Solutions" },
     { first: "Ingénierie", second: "Construction" },
     { first: "Développement", second: "immobilier" },
     { first: "Projet", second: "durable" },
     { first: "Concevoir", second: "réaliser" },
-    { first: "ITEC", second: "Solutions" },
+    { first: "BETEC", second: "Solutions" },
 ];
 
 const FaqTextSlider = () => {

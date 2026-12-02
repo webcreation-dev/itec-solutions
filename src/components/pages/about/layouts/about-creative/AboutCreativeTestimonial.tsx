@@ -10,17 +10,17 @@ import { useVideoModal } from "@/providers/VideoProvider";
 const testimonials = [
     {
         quote: "Une direction qui coordonne les expertises du groupe afin de donner aux projets un cadre clair, fiable et durable.",
-        name: "Direction ITEC Solutions",
+        name: "Direction BETEC",
         company: "Pilotage et coordination du groupe",
     },
     {
         quote: "Notre développement repose sur l’écoute des territoires, la transmission des savoir-faire et des partenariats de confiance.",
-        name: "Direction ITEC Solutions",
+        name: "Direction BETEC",
         company: "Une ambition partagée",
     },
     {
         quote: "Les projets sont pilotés avec la même exigence : qualité technique, cohérence d’ensemble et respect des engagements.",
-        name: "Direction ITEC Solutions",
+        name: "Direction BETEC",
         company: "Exigence et responsabilité",
     },
 ];

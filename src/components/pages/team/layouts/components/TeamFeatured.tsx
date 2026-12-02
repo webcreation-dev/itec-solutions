@@ -18,16 +18,16 @@ const TeamFeatured = () => {
                 <div className="row align-items-center">
                     <div className="col-lg-6">
                         <div className="tp-team-details-thumb mb-30 tp_fade_anim" data-delay=".3">
-                            <img className="w-100 tp-round-20" src="/assets/projets/lovagny-persp-1-min.jpg" alt="Projet de construction ITEC" />
+                            <img className="w-100 tp-round-20" src="/assets/projets/lovagny-persp-1-min.jpg" alt="Projet de construction BETEC" />
                         </div>
                     </div>
                     <div className="col-lg-6">
                         <div className="tp-team-details-title-wrap ml-35 mb-40 tp_fade_anim" data-delay=".5">
                             <span className={`tp-ff-dm fw-500 fs-18 ls-m-4 mb-10 d-inline-block ${subtitleColor}`}>
-                                ITEC Solutions · France, Sénégal, Bénin
+                                BETEC · France, Sénégal, Bénin
                             </span>
                             <p className={`tp-section-ai-para tp-ff-dm mb-35 fw-400 fs-22 ls-m-2 lh-150-per ${descColor}`}>
-                                Les références développées en France nourrissent l’expertise ITEC en Afrique.
+                                Les références développées en France nourrissent l’expertise BETEC en Afrique.
                                 Chaque filiale mobilise les métiers les plus adaptés aux besoins locaux,
                                 de l’étude de structure à la réalisation des travaux.
                             </p>

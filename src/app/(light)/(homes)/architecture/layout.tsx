@@ -10,7 +10,7 @@ export default function ArchitectureLayout({
     return (
         <ThemeProvider>
             <ClientProviders>
-                <MagicCursorProvider bgColor="#fff7ef">
+                <MagicCursorProvider bgColor="#ffffff">
                     <HeaderSearch />
                     <ArchitectureHeader />
                     <div id="smooth-wrapper">

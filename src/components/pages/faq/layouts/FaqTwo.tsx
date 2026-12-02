@@ -22,13 +22,13 @@ const commonQuestions: FaqItem[] = [
         id: "two",
         count: "02",
         question: "Pourquoi ces données sont-elles utilisées ?",
-        answer: "Elles sont utilisées pour répondre à votre demande, vous recontacter si nécessaire et améliorer l’accompagnement proposé par ITEC Solutions.",
+        answer: "Elles sont utilisées pour répondre à votre demande, vous recontacter si nécessaire et améliorer l’accompagnement proposé par BETEC.",
     },
     {
         id: "three",
         count: "03",
         question: "Les données sont-elles partagées ?",
-        answer: "Les informations transmises sont destinées aux équipes habilitées d’ITEC Solutions et, lorsque cela est nécessaire au fonctionnement du site, à ses prestataires techniques. Elles ne sont pas cédées à des tiers à des fins commerciales.",
+        answer: "Les informations transmises sont destinées aux équipes habilitées d’BETEC et, lorsque cela est nécessaire au fonctionnement du site, à ses prestataires techniques. Elles ne sont pas cédées à des tiers à des fins commerciales.",
     },
     {
         id: "four",
@@ -61,7 +61,7 @@ const servicesQuestions: FaqItem[] = [
         id: "three-3",
         count: "03",
         question: "Comment les données sont-elles sécurisées ?",
-        answer: "ITEC Solutions met en œuvre des mesures organisationnelles et techniques raisonnables pour limiter les accès non autorisés, la perte ou l’altération des informations transmises.",
+        answer: "BETEC met en œuvre des mesures organisationnelles et techniques raisonnables pour limiter les accès non autorisés, la perte ou l’altération des informations transmises.",
     },
     {
         id: "four-4",
@@ -73,7 +73,7 @@ const servicesQuestions: FaqItem[] = [
         id: "five-5",
         count: "05",
         question: "À qui s’adresser en cas de demande ?",
-        answer: "Vous pourrez écrire à ITEC Solutions via les coordonnées publiées sur la page Contact. Une adresse dédiée à la confidentialité pourra être ajoutée avant la mise en ligne définitive.",
+        answer: "Vous pourrez écrire à BETEC via les coordonnées publiées sur la page Contact. Une adresse dédiée à la confidentialité pourra être ajoutée avant la mise en ligne définitive.",
     },
 ];
 

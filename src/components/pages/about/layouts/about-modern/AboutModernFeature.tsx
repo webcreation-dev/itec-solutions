@@ -7,7 +7,7 @@ const AboutModernFeature = () => {
                 <div className="row gx-0">
                     <div className="col-lg-6">
                         <div className="tp-about-feature-thumb h-100">
-                            <img className="w-100" src="/assets/projets/lovagny-persp-1-min.jpg" alt="Projet ITEC Solutions" />
+                            <img className="w-100" src="/assets/projets/lovagny-persp-1-min.jpg" alt="Projet BETEC" />
                         </div>
                     </div>
                     <div className="col-lg-6">
@@ -17,7 +17,7 @@ const AboutModernFeature = () => {
                             </h2>
                             <div className="tp_fade_anim" data-delay=".4" data-fade-from="right">
                                 <p className="tp-ff-dm fs-18 lh-140-per tp-text-grey-6 mb-30">
-                                    ITEC Solutions s’appuie sur ses références françaises pour accompagner<br />
+                                    BETEC s’appuie sur ses références françaises pour accompagner<br />
                                     des projets exigeants en France et en Afrique de l’Ouest.
                                 </p>
                             </div>

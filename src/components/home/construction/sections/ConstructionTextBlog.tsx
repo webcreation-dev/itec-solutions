@@ -8,7 +8,7 @@ const blogItems = [
     {
         id: 1,
         userImg: "/assets/img/update-2/blog/blog-user-1.png",
-        userName: "ITEC Solutions",
+        userName: "BETEC",
         role: "Construction & réalisation",
         blogImg: "/assets/img/update-2/blog/blog-thumb-2.jpg",
         title: "Préparer un chantier : coordonner les intervenants dès l’amont.",
@@ -17,7 +17,7 @@ const blogItems = [
     {
         id: 2,
         userImg: "/assets/img/update-2/blog/blog-user-2.png",
-        userName: "ITEC Solutions",
+        userName: "BETEC",
         role: "Développement immobilier",
         blogImg: "/assets/img/update-2/blog/blog-thumb-3.jpg",
         title: "Concevoir un programme immobilier cohérent avec son territoire.",
@@ -45,7 +45,7 @@ const ConstructionTextBlog = () => {
                                 />
                             </div>
                             <div className="cnt-blog-item-content">
-                                <span className="cnt-blog-item-sub">Les expertises ITEC</span>
+                                <span className="cnt-blog-item-sub">Les expertises BETEC</span>
 
                                 <h4 className="cnt-blog-item-title">
                                     <SmartLink

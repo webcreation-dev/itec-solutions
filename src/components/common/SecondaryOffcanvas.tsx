@@ -22,8 +22,8 @@ const SecondaryOffcanvas = () => {
                     <div className="tp-offcanvas-2-left-wrap d-flex justify-content-between align-items-center">
                         <div className="tp-offcanvas-2-logo">
                             <Link href="/">
-                                <Image className="logo-1" width={178} height={89} src="/assets/img/logo/itec-logo.png" alt="ITEC Ingénierie Construction Développement" />
-                                <Image className="logo-2" width={178} height={89} src="/assets/img/logo/itec-logo.png" alt="ITEC Ingénierie Construction Développement" />
+                                <Image className="logo-1" width={640} height={306} src="/assets/img/logo/betec-logo.png" alt="BETEC – Bureau d’études techniques & construction" />
+                                <Image className="logo-2" width={640} height={306} src="/assets/img/logo/betec-logo.png" alt="BETEC – Bureau d’études techniques & construction" />
                             </Link>
                         </div>
                         <div className="tp-offcanvas-2-close d-md-none text-end">

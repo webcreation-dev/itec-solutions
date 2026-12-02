@@ -33,7 +33,7 @@ const ConstructionService = () => {
                         className="cnt-section-subtitle text-white mb-20 tp_fade_anim"
                         data-delay=".3"
                     >
-                        Services ITEC
+                        Services BETEC
                     </span>
 
                     <h3

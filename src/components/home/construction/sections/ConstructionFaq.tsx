@@ -52,8 +52,8 @@ const ConstructionFaq = () => {
                                     </i>
 
                                     <span>
-                                        <span className="text-1">Échanger avec ITEC</span>
-                                        <span className="text-2">Échanger avec ITEC</span>
+                                        <span className="text-1">Échanger avec BETEC</span>
+                                        <span className="text-2">Échanger avec BETEC</span>
                                     </span>
                                 </SmartLink>
                             </div>

@@ -1,4 +1,4 @@
-import { AnalyticsChartIcon, BrandingIcon, ClickAdvertisingIcon, CreativeDesignIcon, DiagnosticLabIcon, DietConsultationIcon, ECommerceSEOIcon, ExteriorDesignIcon, FinancialPlanningIcon, InteriorDesignIcon, MarketResearchIcon, MarketsAndTrendsIcon, PaediatricCareIcon, ProcessOptimizationIcon, ResearchIcon, SEOAnalyticsIcon, SettingsGearIcon, StackedLayersIcon, UIDevelopmentIcon, UiUxIcon, UrbanDesignIcon, WebDevIcon, WebOptimizationIcon, WomensHealthIcon } from "@/svg";
+import { AnalyticsChartIcon, FluidsIcon, ThermalIcon, BrandingIcon, ClickAdvertisingIcon, CreativeDesignIcon, DiagnosticLabIcon, DietConsultationIcon, ECommerceSEOIcon, ExteriorDesignIcon, FinancialPlanningIcon, InteriorDesignIcon, MarketResearchIcon, MarketsAndTrendsIcon, PaediatricCareIcon, ProcessOptimizationIcon, ResearchIcon, SEOAnalyticsIcon, SettingsGearIcon, StackedLayersIcon, UIDevelopmentIcon, UiUxIcon, UrbanDesignIcon, WebDevIcon, WebOptimizationIcon, WomensHealthIcon } from "@/svg";
 import { aiServiceBoxDt, aiServiceItemDt, BaseService, digitalServiceDT } from "@/types";
 
 // ================================
@@ -213,6 +213,22 @@ export const serviceData: MultiHomeServiceDT = {
             description: "Solutions techniques pour les ouvrages et les infrastructures.",
             icon: InteriorDesignIcon,
             delay: ".4",
+        },
+        {
+            id: 5,
+            title: "Études fluides",
+            slug: "fluides",
+            description: "Électricité courants forts et faibles, plomberie et réseaux sanitaires.",
+            icon: FluidsIcon,
+            delay: ".5",
+        },
+        {
+            id: 6,
+            title: "Études thermiques",
+            slug: "thermique",
+            description: "Confort d’été, performance énergétique et réglementation thermique.",
+            icon: ThermalIcon,
+            delay: ".6",
         },
         {
             id: 3,

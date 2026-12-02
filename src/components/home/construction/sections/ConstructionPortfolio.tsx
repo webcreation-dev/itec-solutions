@@ -19,7 +19,7 @@ const portfolioCards = [
         year: "Promotion immobilière",
         title: "Faire émerger des programmes utiles.",
         description: "Des opérations pensées à partir du site, des usages, du marché et de leur valeur durable.",
-        bg: "#43BBC2",
+        bg: "#F7941D",
         img: "/assets/img/update-2/portfolio/home-2/portfolio-thumb-2.jpg",
     },
     {
@@ -34,8 +34,8 @@ const portfolioCards = [
 
 const locationCards = [
     { id: 1, year: "France", flag: "🇫🇷", title: "Un socle d’expertise et de références.", description: "Études de structure, calculs, dimensionnement et maîtrise d’œuvre pour des projets menés avec exigence.", bg: "#DDF4F5", img: "/assets/projets/annecy.jpg" },
-    { id: 2, year: "Sénégal", flag: "🇸🇳", title: "Étudier et réaliser au plus près du terrain.", description: "Des études techniques complétées par la réalisation de travaux, selon les besoins de chaque opération.", bg: "#43BBC2", img: "/assets/img/update-2/portfolio/home-2/portfolio-thumb-2.jpg" },
-    { id: 3, year: "Bénin", flag: "🇧🇯", title: "Une filiale en préparation.", description: "Le Bénin s’inscrit dans la trajectoire de développement d’ITEC Solutions en Afrique de l’Ouest.", bg: "#C6E3E6", img: "/assets/img/update-2/portfolio/home-2/portfolio-thumb-3.jpg" },
+    { id: 2, year: "Sénégal", flag: "🇸🇳", title: "Étudier et réaliser au plus près du terrain.", description: "Des études techniques complétées par la réalisation de travaux, selon les besoins de chaque opération.", bg: "#F7941D", img: "/assets/img/update-2/portfolio/home-2/portfolio-thumb-2.jpg" },
+    { id: 3, year: "Bénin", flag: "🇧🇯", title: "Une filiale en préparation.", description: "Le Bénin s’inscrit dans la trajectoire de développement d’BETEC en Afrique de l’Ouest.", bg: "#C6E3E6", img: "/assets/img/update-2/portfolio/home-2/portfolio-thumb-3.jpg" },
 ];
 
 const ConstructionPortfolio = ({ variant = "projects" }: { variant?: "projects" | "locations" }) => {
@@ -73,7 +73,7 @@ const ConstructionPortfolio = ({ variant = "projects" }: { variant?: "projects" 
                                 data-delay=".5"
                             >
                                 <p>
-                                    ITEC accompagne la construction et le développement immobilier, de la définition
+                                    BETEC accompagne la construction et le développement immobilier, de la définition
                                     du programme jusqu’à la livraison, en réunissant les compétences utiles au projet.
                                 </p>
                             </div>}

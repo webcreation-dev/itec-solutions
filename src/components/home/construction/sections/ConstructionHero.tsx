@@ -93,7 +93,7 @@ const ConstructionHero = () => {
                     data-speed="0.4"
                     data-scale-to="1.02"
                     src="/assets/img/update-2/portfolio/home-2/banner.jpg"
-                    alt="Projet de construction ITEC"
+                    alt="Projet de construction BETEC"
                 />
             </div>
         </>

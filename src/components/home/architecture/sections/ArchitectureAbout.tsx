@@ -12,11 +12,11 @@ const ArchitectureAbout = () => {
                             <h2 className="al-section-archi-title mb-20 text-uppercase  tp_fade_anim" data-delay=".3"><span className="ml-30">notre</span><br /> vision</h2>
                             <div className="row">
                                 <div className="col-md-3 col-12">
-                                    <span className="al-section-archi-subtitle tp_fade_anim" data-delay=".4">01 - ITEC SOLUTIONS</span>
+                                    <span className="al-section-archi-subtitle tp_fade_anim" data-delay=".4">01 - BETEC</span>
                                 </div>
                                 <div className="col-md-9 col-12">
                                     <div className="al-section-archi-content ml-55 tp_fade_anim" data-delay=".5">
-                                        <p className="">ITEC Solutions réunit l&apos;ingénierie, la construction et le développement immobilier pour donner une forme concrète aux ambitions de ses partenaires.</p>
+                                        <p className="">BETEC réunit sous un même toit les études de structure, de fluides (électricité, plomberie) et de thermique, la construction et le développement immobilier.</p>
                                     </div>
                                 </div>
                             </div>
@@ -40,7 +40,7 @@ const ArchitectureAbout = () => {
                             </div>
                             <div className="col-lg-12">
                                 <div className="al-about-archi-content-wrapper ml-200 mr-100 tp_fade_anim" data-delay=".4">
-                                    <p className="al-about-archi-para mb-35">De l&apos;étude initiale à la livraison, nous accompagnons chaque projet avec méthode, rigueur et sens des usages. Notre ambition : créer des réalisations fiables, utiles et durables, adaptées à leur territoire.</p>
+                                    <p className="al-about-archi-para mb-35">Né du rapprochement d&apos;ITEC et d&apos;un bureau d&apos;études spécialisé en fluides et en thermique, BETEC offre un interlocuteur unique, de l&apos;étude initiale à la livraison. Des plans coordonnés entre les disciplines, moins d&apos;aléas sur le chantier et des bâtiments plus performants, adaptés à leur territoire.</p>
                                     <SmartLink className="al-about-archi-link tp-left-right" href="/vision">En savoir plus{" "}
                                         <span className="tp-arrow-angle">
                                             <HeroArrowRightIcon />

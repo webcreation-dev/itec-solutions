@@ -3,10 +3,13 @@ import { ServiceArrowIconFour } from "@/svg";
 import { ServiceItemProps } from "@/types";
 
 const ArchitectureServiceItem: React.FC<ServiceItemProps> = ({ delay, icon: Icon, title, description, slug }) => {
-    const destination = slug === "developpement-immobilier" ? "/construction" : "/ingenierie";
+    const destination =
+        slug === "developpement-immobilier" ? "/construction" :
+        slug === "fluides" || slug === "thermique" ? "/fluides-thermique" :
+        "/ingenierie";
 
     return (
-        <div className="col-lg-3 col-md-6 col-sm-6 mb-30">
+        <div className="col-lg-4 col-md-6 col-sm-6 mb-30">
             <div
                 className="al-service-archi-wrapper tp_fade_anim"
                 data-delay={delay}

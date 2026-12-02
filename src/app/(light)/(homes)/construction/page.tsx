@@ -2,7 +2,7 @@ import { ConstructionAbout, ConstructionBrandSlide, ConstructionFaq, Constructio
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Construction & développement | ITEC Solutions",
+    title: "Construction & développement | BETEC",
 };
 
 const page = () => {

@@ -1,8 +1,8 @@
 import BlogGrid from "@/components/blog/layouts/BlogGrid";
 
 export const metadata = {
-    title: "Actualités | ITEC Solutions",
-    description: "Les actualités, réflexions et projets d’ITEC Solutions.",
+    title: "Actualités | BETEC",
+    description: "Les actualités, réflexions et projets d’BETEC.",
 };
 
 const page = () => {

@@ -21,7 +21,7 @@ sur la qualité, les délais et le budget.`,
     },
     {
         id: 3,
-        text: `ITEC construit des partenariats de confiance avec
+        text: `BETEC construit des partenariats de confiance avec
 les maîtres d’ouvrage, architectes et entreprises
 pour faire émerger des projets utiles et durables.`,
     },

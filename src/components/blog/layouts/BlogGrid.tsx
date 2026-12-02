@@ -30,7 +30,7 @@ const BlogGrid = () => {
                         <div className="col-lg-8">
                             <div className="tp-blog-title-wrap ml-20 mb-45">
                                 <h2 className={`tp-section-title fs-70 fs-lg-50 fs-xs-40 fw-700 text-uppercase mb-50 tp_fade_anim ${isDark ? "tp-text-common-white" : ""}`} data-delay=".5">
-                                    Actualités ITEC
+                                    Actualités BETEC
                                 </h2>
                                 <div className="d-flex align-items-start tp_fade_anim" data-delay=".7">
                                     <span className="mr-40 tp-service-shape d-inline-block">
@@ -38,7 +38,7 @@ const BlogGrid = () => {
                                             {isDark ? (
                                                 <>
                                                     <rect y="12" width="30" height="30" fill="white" />
-                                                    <rect x="15" width="30" height="30" fill="#43BBC2" />
+                                                    <rect x="15" width="30" height="30" fill="#F7941D" />
                                                 </>
                                             ) : (
                                                 <>
@@ -47,7 +47,7 @@ const BlogGrid = () => {
                                                     </mask>
                                                     <g mask="url(#mask0_191_87)">
                                                         <rect y="13" width="30" height="30" fill="#030303" />
-                                                        <rect x="15" y="1" width="30" height="30" fill="#43BBC2" />
+                                                        <rect x="15" y="1" width="30" height="30" fill="#F7941D" />
                                                     </g>
                                                 </>
                                             )}

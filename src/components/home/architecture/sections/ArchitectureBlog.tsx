@@ -32,7 +32,7 @@ const ArchitectureBlog = () => {
                             data-delay=".6"
                         >
                             <p className="m-0">
-                                Découvrez les réflexions, projets et initiatives qui portent le développement d&apos;ITEC Solutions.
+                                Découvrez les réflexions, projets et initiatives qui portent le développement de BETEC.
                             </p>
                         </div>
                     </div>

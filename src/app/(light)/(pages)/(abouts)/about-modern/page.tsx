@@ -3,8 +3,8 @@ import AboutModern from "@/components/pages/about/layouts/AboutModern";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Notre vision | ITEC Solutions",
-    description: "La vision et les ambitions de développement d’ITEC Solutions.",
+    title: "Notre vision | BETEC",
+    description: "La vision et les ambitions de développement d’BETEC.",
 };
 
 const page = () => {

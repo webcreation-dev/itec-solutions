@@ -6,7 +6,7 @@ const ContactMap = () => {
             <div className="tp-contact-map-box">
                 <iframe
                     src="https://www.google.com/maps?q=Haute-Savoie%2C%20France&output=embed"
-                    title="ITEC Solutions · Haute-Savoie, France"
+                    title="BETEC · Haute-Savoie, France"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"

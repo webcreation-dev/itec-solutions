@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation";
 const quickLinks = [
     { label: "Vision", href: "/vision" },
     { label: "Ingénierie", href: "/ingenierie" },
+    { label: "Fluides & Thermique", href: "/fluides-thermique" },
     { label: "Références", href: "/references" },
     { label: "Actualités", href: "/blog-grid" },
     { label: "Contact", href: "/contact" },
@@ -21,15 +22,15 @@ const ArchitectureFooter = () => {
     const showProjectCta = pathname === "/";
 
     const footerClassesName = {
-        sectionBg: !isDarkTheme ? "/assets/img/update/footer/bg.jpg" : undefined,
-        sectionBgColor: isDarkTheme ? "#121212" : undefined,
-        brandLogo: "/assets/img/logo/itec-logo.png",
+        sectionBg: undefined,
+        sectionBgColor: isDarkTheme ? "#121212" : "#f2f5f9",
+        brandLogo: "/assets/img/logo/betec-logo-full.png",
     }
 
     return (
         <footer
             className="bg-position"
-            style={{ backgroundImage: `url(${footerClassesName.sectionBg})`, backgroundColor: footerClassesName.sectionBgColor }}
+            style={{ backgroundImage: footerClassesName.sectionBg ? `url(${footerClassesName.sectionBg})` : undefined, backgroundColor: footerClassesName.sectionBgColor }}
         >
             {/* ================= CTA AREA ================= */}
             {showProjectCta && <div className="al-cta-archi-area pt-150 pb-120">
@@ -102,16 +103,10 @@ const ArchitectureFooter = () => {
                                 <Link href="/" className="itec-footer-logo-link">
                                     <Image
                                         className="itec-footer-logo-image"
-                                        width={178}
-                                        height={89}
+                                        width={640}
+                                        height={410}
                                         src={footerClassesName.brandLogo}
-                                        alt="ITEC Ingénierie Construction Développement"
-                                        style={{
-                                            display: "block",
-                                            borderRadius: 10,
-                                            clipPath: "inset(0 round 10px)",
-                                            overflow: "hidden",
-                                        }}
+                                        alt="BETEC – Bureau d’études techniques & construction"
                                     />
                                 </Link>
                             </div>
@@ -197,7 +192,7 @@ const ArchitectureFooter = () => {
                                                 id="checkbox"
                                             />
                                             <label htmlFor="checkbox">
-                                                J&apos;accepte de recevoir les actualités ITEC.
+                                                J&apos;accepte de recevoir les actualités BETEC.
                                             </label>
                                         </div>
                                     </form>
@@ -227,7 +222,7 @@ const ArchitectureFooter = () => {
                                     réservés à{" "}
                                     <Link href="#" target="_blank">
                                         {" "}
-                                        ITEC Solutions{" "}
+                                        BETEC{" "}
                                     </Link>
                                 </p>
                             </div>

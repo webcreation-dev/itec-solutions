@@ -11,7 +11,7 @@ const ConstructionAbout = () => {
                     <div className="row align-items-end">
                         <div className="col-xl-8 col-lg-8">
                             <div className="ar-about-title-box">
-                                <span className="cnt-section-subtitle mb-20 tp_fade_anim" data-delay=".3">ITEC Solutions</span>
+                                <span className="cnt-section-subtitle mb-20 tp_fade_anim" data-delay=".3">BETEC</span>
                                 <h3 className="tp-section-title-clash-600 fs-60 fw-500 mb-0 pb-40 tp_fade_anim" data-delay=".4">
                                     Une expertise qui réunit ingénierie,
                                     construction et développement immobilier.
@@ -38,7 +38,7 @@ const ConstructionAbout = () => {
                             </h3>
                             <div className="tp_fade_anim" data-delay=".4">
                                 <p>
-                                    ITEC organise les savoir-faire nécessaires pour faire avancer les projets avec clarté et continuité.
+                                    BETEC organise les savoir-faire nécessaires pour faire avancer les projets avec clarté et continuité.
                                 </p>
                             </div>
                             <div className="cnt-about-btn-box tp_fade_anim" data-delay=".5" data-fade-from="top" data-ease="bounce">

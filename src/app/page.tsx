@@ -5,14 +5,14 @@ import { ClientProviders, ThemeProvider } from "@/providers";
 import { MagicCursorProvider } from "@/providers/MagicCursorProvider";
 
 export const metadata: Metadata = {
-  title: "ITEC Solutions | Ingénierie, Construction & Développement",
+  title: "BETEC | Ingénierie, Construction & Développement",
 };
 
 export default function RootPage() {
   return (
     <ThemeProvider>
       <ClientProviders>
-        <MagicCursorProvider bgColor="#fff7ef">
+        <MagicCursorProvider bgColor="#ffffff">
           <HeaderSearch />
           <ArchitectureHeader />
           <div id="smooth-wrapper">

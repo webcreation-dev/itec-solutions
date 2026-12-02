@@ -12,9 +12,9 @@ import { useIsDarkRoute } from "@/hooks";
 const ArchitectureFact = () => {
     const isDarkTheme = useIsDarkRoute();
     const factClassesName = {
-        sectionBg: !isDarkTheme ? "/assets/img/update/fact/bg.jpg" : undefined,
-        sectionBgColor: isDarkTheme ? "#121212" : undefined,
-        shapeFill: isDarkTheme ? "currentColor" : "#1C1D21",
+        sectionBg: undefined,
+        sectionBgColor: isDarkTheme ? "#121212" : "#f2f5f9",
+        shapeFill: isDarkTheme ? "currentColor" : "#00254c",
     }
 
     const facts = [
@@ -38,7 +38,7 @@ const ArchitectureFact = () => {
     return (
         <div
             className="al-fact-archi-area bg-position pt-150 pb-120"
-            style={{ backgroundImage: `url(${factClassesName.sectionBg})`, backgroundColor: factClassesName.sectionBgColor }}
+            style={{ backgroundImage: factClassesName.sectionBg ? `url(${factClassesName.sectionBg})` : undefined, backgroundColor: factClassesName.sectionBgColor }}
         >
             <div className="container">
                 <div className="row">
@@ -57,11 +57,11 @@ const ArchitectureFact = () => {
 
                         <div className="al-fact-archi-thumb tp_fade_anim">
                             <Image
-                                width={736}
-                                height={822}
+                                width={733}
+                                height={819}
                                 className="w-100 img-fluid"
-                                src="/assets/img/update/fact/bitmap.png"
-                                alt="bitmap"
+                                src="/assets/img/update/fact/placeholder-733x819.png"
+                                alt="Image d’exemple 733 × 819"
                             />
                         </div>
                     </div>

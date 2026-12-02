@@ -1,94 +1,70 @@
 "use client";
-import { useIsDarkRoute, useStickyHeader } from "@/hooks";
-import { SecondaryOffcanvas, SmartLink } from "@/components/common";
-import HeaderMenus from "./components/HeaderMenu";
+import { SecondaryOffcanvas } from "@/components/common";
+import headerMenuData from "@/data/menu-rendered/menu-data";
+import { useStickyHeader } from "@/hooks";
 import useGlobalContext from "@/hooks/useContext";
-import { HeaderButtonArrow } from "@/svg";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
+const ArrowRight = ({ size = 13 }: { size?: number }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+);
+
+const MenuIcon = () => (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+    </svg>
+);
+
+/* Barre de navigation « verre » : transparente sur le hero de l'accueil, bleu marine ailleurs. */
 const ArchitectureHeader = () => {
     const { toggleSecondarySidebar } = useGlobalContext();
-    const isSticky = useStickyHeader(20);
+    const isSticky = useStickyHeader(80);
+    const pathname = usePathname();
+    const onHero = pathname === "/";
 
-    const isDarkTheme = useIsDarkRoute();
-    // -------------------------------
-    // Class & Asset Mapping
-    // -------------------------------
-    const headerClassNames = {
-        stickyBg: isDarkTheme ? "sticky-black-bg" : "sticky-white-bg",
-        dropdownBg: isDarkTheme ? "dropdown-black-bg" : "dropdown-white-bg",
-    };
-    // -------------------------------
+    const isActive = (link: string) => (link === "/" ? pathname === "/" : pathname?.startsWith(link));
 
     return (
         <>
-            <header>
-                <div id="header-sticky" className={`tp-header-area pre-header al-header-archi ${headerClassNames.stickyBg} tp-header-blur header-transparent tp-header-lg-spacing ${isSticky ? "header-sticky" : ""
-                    }`}>
-                    <div className="container-fluid container-1750">
-                        <div className="row align-items-center">
-                            <div className="col-xl-9 col-5">
-                                <div className="tp-header-sa-wrap d-lg-flex align-items-center">
-                                    <div className="tp-header-logo tp-header-sa-logo mr-50">
-                                        <Link href="/">
-                                            {isDarkTheme ? (
-                                                <>
-                                                    <Image
-                                                        className="logo-1"
-                                                        width={178}
-                                                        height={89}
-                                                        src="/assets/img/logo/itec-logo.png"
-                                                        alt="ITEC Ingénierie Construction Développement"
-                                                    />
-                                                    <Image
-                                                        className="logo-2 d-none"
-                                                        width={178}
-                                                        height={89}
-                                                        src="/assets/img/logo/itec-logo.png"
-                                                        alt="ITEC Ingénierie Construction Développement"
-                                                    />
-                                                </>
-                                            ) : (
-                                                <Image
-                                                    width={178}
-                                                    height={89}
-                                                    src="/assets/img/logo/itec-logo.png"
-                                                    alt="ITEC Ingénierie Construction Développement"
-                                                />
-                                            )}
-                                        </Link>
-                                    </div>
-                                    <div className={`tp-main-menu al-main-menu-archi tp-header-dropdown ${headerClassNames.dropdownBg} d-none d-xl-block`}>
-                                        <nav className="tp-mobile-menu-active">
-                                            <HeaderMenus />
-                                        </nav>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-7">
-                                <div className="tp-header-right d-flex align-items-center justify-content-end">
-                                    <div className="tp-header-btn tp-header-btn-spacing d-none d-md-inline-block">
-                                        <SmartLink href="/contact" className="itec-header-talk tp-btn-lg d-inline-block lh-0 tp-round-26 fs-15 tp-bg-common-black text-uppercase ls-0 tp-btn-switch-animation tp-text-common-white hover-text-white tp-ff-heading fw-500">
-                                            <span className="d-flex align-items-center justify-content-center">
-                                                <span className="btn-text">Discutons</span>
-                                                <span className="btn-icon"><HeaderButtonArrow /></span>
-                                                <span className="btn-icon"><HeaderButtonArrow /></span>
-                                            </span>
-                                        </SmartLink>
-                                    </div>
-                                    <button
-                                        onClick={toggleSecondarySidebar}
-                                        className="tp-menu-bar tp-header-sidebar-btn tp-header-2-menu-btn d-xl-none ml-20"
-                                        aria-label="Ouvrir le menu"
-                                    >
-                                        <span></span>
-                                        <span></span>
-                                        <span></span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
+            <header className={`betec-header ${onHero ? "is-on-hero" : "is-solid"} ${isSticky ? "is-sticky" : ""}`}>
+                <div className="betec-navbar">
+                    <Link href="/" className="betec-navbar__logo" aria-label="Accueil">
+                        <Image
+                            width={640}
+                            height={306}
+                            src="/assets/img/logo/betec-logo.png"
+                            alt="BETEC – Bureau d’études techniques & construction"
+                            priority
+                        />
+                    </Link>
+                    <nav className="betec-navbar__links" aria-label="Menu principal">
+                        {headerMenuData.map((item) => (
+                            <Link
+                                key={item.id}
+                                href={item.link}
+                                className={`betec-navbar__link ${isActive(item.link) ? "is-active" : ""}`}
+                            >
+                                {item.title}
+                            </Link>
+                        ))}
+                    </nav>
+                    <div className="betec-navbar__actions">
+                        <Link href="/contact" className="betec-btn betec-btn--orange betec-navbar__cta" aria-label="Discutons">
+                            <span className="betec-btn__label">Discutons</span>
+                            <span className="betec-btn__dot"><ArrowRight /></span>
+                        </Link>
+                        <button
+                            type="button"
+                            className="betec-navbar__burger"
+                            onClick={toggleSecondarySidebar}
+                            aria-label="Ouvrir le menu"
+                        >
+                            <MenuIcon />
+                        </button>
                     </div>
                 </div>
             </header>

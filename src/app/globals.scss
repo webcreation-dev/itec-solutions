@@ -6,72 +6,63 @@
 @forward '../../public/assets/scss/main.scss';
 @import 'react-photo-view/dist/react-photo-view.css';
 
-/* Navigation ITEC : conserver tous les liens sur une seule ligne. */
-.al-main-menu-archi nav > ul {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-}
-
-.al-main-menu-archi nav > ul > li {
-    margin: 0 12px;
-    white-space: nowrap;
-}
-
-.itec-header-talk,
-.itec-header-talk .btn-text,
-.itec-header-talk .btn-icon,
-.itec-header-talk .btn-icon svg,
-.itec-header-talk .btn-icon svg path {
-    color: #fff !important;
-    fill: #fff !important;
-}
-
-/* Palette ITEC, dérivée du logo : bleu nuit et turquoise. */
+/* Palette BETEC, dérivée du logo : bleu marine et orange. */
 :root {
-    --tp-theme-primary: #43bbc2;
-    --tp-theme-secondary: #278f96;
-    --tp-theme-1: #263d4a;
-    --tp-common-black-1: #263d4a;
-    --tp-common-black-4: #45606d;
-    --tp-common-blue: #278f96;
-    --tp-common-blue-2: #43bbc2;
-    --tp-common-green: #43bbc2;
-    --tp-common-green-2: #43bbc2;
-    --tp-common-green-3: #e2f5f5;
-    --tp-common-nights: #263d4a;
-    --tp-common-red: #278f96;
+    --betec-navy: #00254c;
+    --betec-navy-2: #1d4f8c;
+    --betec-orange: #f7941d;
+    --betec-orange-dark: #d97a06;
+    --betec-light: #f2f5f9;
+    --tp-theme-primary: var(--betec-orange);
+    --tp-theme-secondary: var(--betec-navy);
+    --tp-theme-1: var(--betec-navy);
+    --tp-common-black-1: var(--betec-navy);
+    --tp-common-black-4: #3a5577;
+    --tp-common-blue: var(--betec-navy-2);
+    --tp-common-blue-2: var(--betec-navy-2);
+    --tp-common-green: var(--betec-orange);
+    --tp-common-green-2: var(--betec-orange);
+    --tp-common-green-3: #fff1df;
+    --tp-common-nights: var(--betec-navy);
+    --tp-common-red: var(--betec-orange);
+    --tp-common-pink: var(--betec-orange);
+    --tp-common-cream: #8396b0;
 }
 
 .tp-header-logo img,
-.al-footer-archi-logo img,
-.tp-search-logo img {
-    width: 178px;
+.tp-search-logo img,
+.tp-offcanvas-2-logo img {
+    width: 170px;
     height: auto;
-    max-height: 72px;
+    max-height: none;
     object-fit: contain;
+}
+
+@media (max-width: 575px) {
+    .tp-header-logo img { width: 135px; }
 }
 
 .al-footer-archi-logo .itec-footer-logo-link {
     display: inline-block;
-    width: 178px;
-    height: 89px;
     padding: 0 !important;
     border: 0 !important;
     background: transparent !important;
-    overflow: hidden;
-    border-radius: 10px !important;
     line-height: 0;
 }
 
 .al-footer-archi-logo img.itec-footer-logo-image {
     display: block;
-    width: 178px !important;
-    height: 89px !important;
+    width: 280px !important;
+    max-width: 100%;
+    height: auto !important;
     max-height: none !important;
-    object-fit: cover !important;
-    border-radius: 10px !important;
-    clip-path: inset(0 round 10px);
+    object-fit: contain !important;
+}
+
+/* Fonds crème du modèle remplacés par un gris-bleu clair. */
+.al-footer-archi-area,
+footer.bg-position {
+    background-color: var(--betec-light);
 }
 
 /* Le portrait transparent du hero Construction doit rester contenu dans la bannière. */
@@ -111,152 +102,340 @@
     }
 
     .tp-offcanvas-2-area .tp-offcanvas-menu > nav > ul > li > a {
-        color: #263d4a !important;
+        color: var(--betec-navy) !important;
     }
 }
 
-/* Accueil ITEC : le carrousel reste strictement derrière la bannière Architecture. */
-.itec-architecture-hero-slider {
-    position: absolute !important;
-    inset: 0;
-    z-index: 0;
-    width: 100%;
-    height: 100%;
-}
-
-.itec-architecture-hero-slider .swiper-slide,
-.itec-architecture-hero-slide {
-    width: 100%;
-    height: 100%;
-}
-
-.itec-architecture-hero-slide {
-    position: relative;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-
-.itec-architecture-hero-slide::after {
-    position: absolute;
-    inset: 0;
-    content: "";
-    background: linear-gradient(0deg, rgba(0, 0, 0, .58) 0%, rgba(0, 0, 0, .12) 38%, transparent 68%);
-    pointer-events: none;
-}
-
-.itec-architecture-hero-caption {
-    position: absolute;
-    z-index: 1;
-    left: clamp(24px, 7vw, 130px);
-    bottom: clamp(28px, 6vw, 105px);
-    max-width: min(440px, calc(100% - 48px));
-    color: #fff;
-    font-family: var(--tp-ff-inter);
-    text-shadow: 0 2px 18px rgba(0, 0, 0, .5);
-}
-
-.itec-architecture-hero-caption .itec-architecture-hero-project-title {
-    display: block;
-    margin-bottom: 10px;
-    color: #fff !important;
-    font-size: clamp(30px, 2.8vw, 46px) !important;
-    font-weight: 600 !important;
-    line-height: 1.1 !important;
-    letter-spacing: -.03em;
-}
-
-.itec-architecture-hero-caption .itec-architecture-hero-project-detail {
-    margin: 0;
-    color: #fff !important;
-    font-size: clamp(16px, 1.25vw, 20px) !important;
-    line-height: 1.45 !important;
-    font-weight: 400 !important;
-}
-
-.itec-architecture-hero-project-link {
+/* =========================================================
+   Boutons pilule BETEC (pastille ronde à droite)
+   ========================================================= */
+.betec-btn {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    width: 142px;
-    min-height: 36px;
-    margin-top: 18px;
-    padding: 0;
-    border: 1px solid #35b8c4;
-    background: #35b8c4;
-    color: #fff;
-    font-size: 11px !important;
-    line-height: 1 !important;
+    gap: 14px;
+    height: 46px;
+    padding: 0 5px 0 22px;
+    border-radius: 999px;
+    font-size: 14.5px;
     font-weight: 700;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-    transition: .25s ease;
+    line-height: 1;
+    white-space: nowrap;
+    transition: transform .2s, box-shadow .2s, background .2s;
+}
+.betec-btn:hover { transform: translateY(-2px); }
+.betec-btn__dot {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    transition: transform .25s;
+}
+.betec-btn:hover .betec-btn__dot { transform: rotate(-45deg); }
+.betec-btn--orange {
+    background: var(--betec-orange);
+    color: var(--betec-navy) !important;
+    box-shadow: 0 0 0 4px rgba(247, 148, 29, .25);
+}
+.betec-btn--orange .betec-btn__dot {
+    background: var(--betec-navy);
+    color: var(--betec-orange);
 }
 
-.itec-architecture-hero-project-link .btn-icon {
-    margin-right: 3px;
+/* =========================================================
+   Barre de navigation
+   ========================================================= */
+.betec-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    padding-top: 32px;
+    pointer-events: none;
 }
-
-.itec-architecture-hero-project-link .btn-text {
-    color: #fff !important;
-    font-size: 11px !important;
-    line-height: 1 !important;
-    white-space: nowrap !important;
+.betec-navbar {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: calc(100% - 228px);
+    max-width: 1188px;
+    margin: 0 auto;
+    padding: 8px 8px 8px 8px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transition: background .3s, box-shadow .3s;
 }
-
-.itec-architecture-hero-project-link .btn-icon svg {
-    width: 20px;
-    height: 8px;
+.betec-header.is-solid .betec-navbar {
+    background: var(--betec-navy);
+    border-color: var(--betec-navy);
 }
-
-.itec-architecture-hero-project-link:hover {
-    border-color: #fff;
+.betec-header.is-sticky {
+    position: fixed;
+    padding-top: 12px;
+    animation: betecHeaderIn .45s ease;
+}
+.betec-header.is-sticky .betec-navbar {
+    background: rgba(0, 37, 76, .92);
+    border-color: rgba(255, 255, 255, .08);
+    box-shadow: 0 18px 40px -22px rgba(0, 20, 45, .7);
+}
+@keyframes betecHeaderIn {
+    from { transform: translateY(-100%); }
+    to { transform: none; }
+}
+.betec-navbar__logo {
+    display: inline-flex;
+    flex-shrink: 0;
+    padding: 6px 12px;
+    border-radius: 5px;
     background: #fff;
-    color: #263d4a;
+    line-height: 0;
+    box-shadow: 0 10px 24px -14px rgba(5, 25, 60, .55);
 }
-
-.itec-architecture-hero-project-link:hover .btn-text,
-.itec-architecture-hero-project-link:hover .btn-icon,
-.itec-architecture-hero-project-link:hover .btn-icon svg,
-.itec-architecture-hero-project-link:hover .btn-icon svg path {
-    color: #263d4a !important;
-    fill: #263d4a !important;
+.betec-navbar__logo img {
+    display: block;
+    width: 112px;
+    height: auto;
 }
-
-/* Accueil : les réseaux sociaux restent lisibles sur les visuels du hero. */
-.al-hero-archi-social a,
-.al-hero-archi-social a i {
+.betec-navbar__links {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.betec-navbar__link {
+    padding: 10px 13px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    color: rgba(255, 255, 255, .85) !important;
+    transition: background .2s, color .2s;
+}
+.betec-navbar__link:hover {
     color: #fff !important;
+    background: rgba(255, 255, 255, .08);
+}
+.betec-navbar__link.is-active {
+    color: #fff !important;
+    background: rgba(255, 255, 255, .18);
+}
+.betec-navbar__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.betec-navbar__burger {
+    display: none;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    color: #fff;
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(255, 255, 255, .18);
+    transition: background .2s;
+}
+.betec-navbar__burger:hover { background: rgba(255, 255, 255, .22); }
+
+@media (max-width: 1240px) {
+    .betec-navbar__links { display: none; }
+    .betec-navbar__burger { display: grid; }
+}
+@media (max-width: 1100px) {
+    .betec-navbar { width: calc(100% - 48px); }
+}
+@media (max-width: 640px) {
+    .betec-header { padding-top: 24px; }
+    .betec-navbar { width: calc(100% - 32px); }
+    .betec-navbar__logo img { width: 96px; }
+    .betec-navbar__cta .betec-btn__label { display: none; }
+    .betec-navbar__cta { padding: 0 5px; }
 }
 
-/* La hauteur d'origine était donnée par le grand titre, désormais retiré. */
-.al-hero-archi-area {
-    min-height: 955px;
+/* =========================================================
+   Hero de l'accueil
+   ========================================================= */
+.betec-hero-wrap {
+    padding: 16px 16px 0;
 }
-
-@media (max-width: 1399px) {
-    .al-hero-archi-area { min-height: 725px; }
-}
-
-@media (max-width: 1199px) {
-    .al-hero-archi-area { min-height: 695px; }
-}
-
-@media (max-width: 991px) {
-    .al-hero-archi-area { min-height: 625px; }
-}
-
-@media (max-width: 767px) {
-    .al-hero-archi-area { min-height: 595px; }
-}
-
-@media (max-width: 575px) {
-    .al-hero-archi-area { min-height: 442px; }
-}
-
-.al-hero-archi-area > .container-fluid {
+.betec-hero {
     position: relative;
-    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    height: 756px;
+    border-radius: 24px;
+    overflow: hidden;
+    color: #fff;
+    background: var(--betec-navy);
+}
+.betec-hero__bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.06);
+    transition: opacity 1.1s ease, transform 7s ease;
+}
+.betec-hero__bg.is-active {
+    opacity: 1;
+    transform: scale(1);
+}
+.betec-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(0, 28, 58, .45) 0%, rgba(0, 28, 58, 0) 22%),
+        linear-gradient(90deg, rgba(0, 28, 58, .85) 0%, rgba(0, 28, 58, .6) 32%, rgba(0, 28, 58, .12) 58%, rgba(0, 28, 58, 0) 100%),
+        linear-gradient(0deg, rgba(0, 28, 58, .6) 0%, rgba(0, 28, 58, 0) 28%);
+}
+.betec-hero__content {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: grid;
+    padding-top: 100px;
+}
+.betec-hero__slide {
+    grid-area: 1 / 1;
+    align-self: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(24px);
+    transition: opacity .7s ease, transform .7s ease, visibility .7s;
+}
+.betec-hero__slide.is-active {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition-delay: .25s;
+}
+.betec-hero__project {
+    display: inline-block;
+    margin-bottom: 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .75);
+}
+.betec-hero__title {
+    margin: 0;
+    color: #fff;
+    font-size: 66px;
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -.025em;
+    text-shadow: 0 2px 18px rgba(0, 20, 45, .45);
+}
+.betec-hero__title strong {
+    font-weight: 700;
+    color: var(--betec-orange);
+}
+.betec-hero__text {
+    margin: 22px 0 30px;
+    max-width: 470px;
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, .85);
+    text-shadow: 0 2px 18px rgba(0, 20, 45, .45);
+}
+.betec-hero__bar-wrap {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 40px;
+}
+.betec-hero__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 14px 0 20px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .07);
+    border: 1px solid rgba(255, 255, 255, .12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+.betec-hero__present {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .75);
+}
+.betec-hero__controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.betec-hero__progress {
+    display: flex;
+    gap: 16px;
+    margin-right: 18px;
+}
+.betec-hero__track {
+    position: relative;
+    width: 54px;
+    height: 19px;
+    padding: 8px 0;
+    background-clip: content-box;
+    background-color: rgba(255, 255, 255, .22);
+    border-radius: 3px;
+    overflow: hidden;
+}
+.betec-hero__track span {
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 0;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--betec-orange);
+}
+.betec-hero__track.is-done span { width: 100%; }
+.betec-hero__track.is-active span { animation: betecHeroProgress linear forwards; }
+@keyframes betecHeroProgress {
+    from { width: 0; }
+    to { width: 100%; }
+}
+.betec-hero__ctrl {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, .25);
+    color: #fff;
+    transition: background .2s, border-color .2s, color .2s;
+}
+.betec-hero__ctrl:hover {
+    background: var(--betec-orange);
+    border-color: var(--betec-orange);
+    color: var(--betec-navy);
+}
+@media (max-width: 991px) {
+    .betec-hero__title { font-size: 54px; }
+}
+@media (max-width: 640px) {
+    .betec-hero { height: 640px; }
+    .betec-hero__title { font-size: 40px; }
+    .betec-hero__text { font-size: 15.5px; }
+    .betec-hero__progress,
+    .betec-hero__present { display: none; }
+    .betec-hero__bar { justify-content: flex-end; }
+    .betec-hero__bar-wrap { margin-bottom: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .betec-hero__bg,
+    .betec-hero__slide { transition: opacity .3s; transform: none !important; }
 }
 
 /* Vision : rendre le bloc Direction lisible sans le surdimensionner sur mobile. */

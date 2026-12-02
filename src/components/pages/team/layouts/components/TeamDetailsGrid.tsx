@@ -55,7 +55,7 @@ const TeamDetailsGrid = ({ variant = "team" }: TeamDetailsGridProps) => {
     const linkPath = isDark ? "/dark/team-details" : "/team-details";
     const members = isLeadership
         ? [{
-            name: "Direction ITEC Solutions",
+            name: "Direction BETEC",
             role: "Fondateur · Direction générale",
             img: "/assets/img/team/thumb.jpg",
             speed: ".9",
@@ -72,7 +72,7 @@ const TeamDetailsGrid = ({ variant = "team" }: TeamDetailsGridProps) => {
                                 <h2 className={`tp-team-sa-title mb-25 tp_fade_anim ${titleClass}`} data-delay=".3">Notre fondateur</h2>
                                 <div className="tp-service-2-para tp-techonolgy-para tp-team-sa-para tp_fade_anim" data-delay=".5">
                                     <p className={`fs-18 ${pClass}`}>
-                                        « J’ai créé ITEC Solutions avec la conviction qu’un projet réussi repose sur une expertise solide, une écoute constante et une exigence partagée. Notre ambition est de mettre ces savoir-faire au service des territoires, en France comme en Afrique de l’Ouest. »
+                                        « J’ai créé BETEC avec la conviction qu’un projet réussi repose sur une expertise solide, une écoute constante et une exigence partagée. Notre ambition est de mettre ces savoir-faire au service des territoires, en France comme en Afrique de l’Ouest. »
                                     </p>
                                 </div>
                             </div>

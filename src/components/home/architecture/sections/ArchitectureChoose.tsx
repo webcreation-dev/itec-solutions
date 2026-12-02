@@ -45,7 +45,7 @@ const ArchitectureChoose = () => {
                                 className="al-section-archi-subtitle tp-text-theme-secondary tp_fade_anim"
                                 data-delay=".4"
                             >
-                                04 - Pourquoi ITEC
+                                04 - Pourquoi BETEC
                             </span>
                         </div>
                     </div>
